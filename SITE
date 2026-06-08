@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Agrinho - Notícias do Campo</title>
+    <style>
+        /* Reset e Configurações Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f7f5f0;
+            color: #4a3b32;
+        }
+
+        /* Topo do Portal */
+        .topo-barra {
+            background-color: #3e2723; /* Marrom terra */
+            color: #fff;
+            padding: 8px 0;
+            font-size: 0.85rem;
+            text-align: center;
+        }
+
+        header {
+            background-color: #2e7d32; /* Verde fazenda */
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #c8e6c9;
+            margin-top: 5px;
+        }
+
+        /* Layout Principal (Dois lados) */
+        .conteudo-principal {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        /* Área de Artigos (Esquerda) */
+        .artigos {
+            flex: 2;
+            min-width: 300px;
+        }
+
+        .postagem {
+            background: #fff;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 6px;
+            border-bottom: 4px solid #8d6e63;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .postagem .categoria {
+            display: inline-block;
+            background-color: #4caf50;
+            color: white;
+            padding: 3px 8px;
+            font-size: 0.8rem;
+            border-radius: 3px;
+            text-transform: uppercase;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .postagem h2 {
+            color: #2e7d32;
+            margin-bottom: 10px;
+        }
+
+        .postagem .data {
+            font-size: 0.85rem;
+            color: #888;
+            margin-bottom: 15px;
+        }
+
+        /* Barra Lateral (Direita) */
+        .barra-lateral {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .widget {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .widget h3 {
+            color: #3e2723;
